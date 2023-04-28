@@ -20,7 +20,7 @@ Name | 번역 | 비고
 Agent | 에이전트 |  
 API | (번역하지 않음) |  
 Chain | 체인 |  
-Chat Models | 채팅 모델 |
+Chat Models | 대화 모델 |
 Component | 컴포넌트 |  
 Document Loaders | 문서 로더 | 
 Embeddings | 임베딩 | 

@@ -20,13 +20,19 @@ Name | 번역 | 비고
 Agent | 에이전트 |  
 API | (번역하지 않음) |  
 Chain | 체인 |  
+Chat Models | 채팅 모델 |
 Component | 컴포넌트 |  
+Document Loaders | 문서 로더 | 
+Embeddings | 임베딩 | 
 Examples | 예시 |  
 Getting Started | 시작하기 | 파이토치, 파이어베이스 한국어 문서 참고함
 LLM | 대규모 언어 모델(LLM) | NVIDIA 한국어 문서 참고함<br/>‘대규모 언어 모델’보다 LLM이 더 친숙한 사용자가 있음을 감안해 함께 표기함<br/>동일 페이지에 LLM이 여러 번 등장할 경우 LLM으로만 표기함
 Message | 메시지 | 국립국어원 규범 표기 기준 ‘메세지’는 허용하지 않음
-Quickstart | 빠른 시작 | 텐서플로우 한국어 문서 참고함
 Prompt | 프롬프트 |  
+Quickstart | 빠른 시작 | 텐서플로우 한국어 문서 참고함
+Retrievers | 리트리버 | 
+Vector Stores | 벡터 저장소 |
+
 
 
 <br/>
